@@ -144,13 +144,13 @@ Technical Documentation
 
 The following screenshots document the practical activities completed in this home lab.
 
-![VirtualBox Home Lab](01-Home-Lab-Environment.png)
+![VirtualBox Home Lab](screenshots/01-Home-Lab-Environment.png)
 
-![Network Connectivity](02-Network-Connectivity.png)
+![Network Connectivity](screenshots/02-Network-Connectivity.png)
 
-![Windows Event ID 4625](03-Windows-Event-4625-Investigation.png)
+![Windows Event ID 4625](screenshots/03-Windows-Event-4625-Investigation.png)
 
-![Sysmon Process Monitoring](04-Sysmon-Process-Monitoring.png)
+![Sysmon Process Monitoring](screenshots/04-Sysmon-Process-Monitoring.png)
 
 7. Learning Objectives and Future Improvements
 
