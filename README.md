@@ -144,21 +144,13 @@ Technical Documentation
 
 The following screenshots document the practical activities completed in this home lab.
 
-6.1 Virtual Lab Environment
+![VirtualBox Home Lab](01-Home-Lab-Environment.png)
 
+![Network Connectivity](02-Network-Connectivity.png)
 
+![Windows Event ID 4625](03-Windows-Event-4625-Investigation.png)
 
-6.2 Network Connectivity Testing
-
-
-
-6.3 Windows Authentication Investigation – Event ID 4625
-
-
-
-6.4 Sysmon Process Monitoring – Event ID 1
-
-
+![Sysmon Process Monitoring](04-Sysmon-Process-Monitoring.png)
 
 7. Learning Objectives and Future Improvements
 
